@@ -1,0 +1,24 @@
+{
+  "name": "video-scoreboard",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/KODLQ/video-scoreboard.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/KODLQ/video-scoreboard/issues"
+  },
+  "homepage": "https://github.com/KODLQ/video-scoreboard#readme",
+  "devDependencies": {
+    "openspec": "^0.0.0"
+  }
+}
