@@ -4,7 +4,7 @@
 The system SHALL support multiple scoreboard templates for different racket-sport scoring modes.
 
 #### Scenario: Select scoring mode template
-- **WHEN** a user chooses a template for tennis, padel, or badminton
+- **WHEN** a user chooses a template for tennis, padel, badminton, squash (to 9 / to 11), table tennis (to 11 / to 21), or racketlon (4x21)
 - **THEN** the scoreboard layout and scoring fields update to match that mode.
 
 ### Requirement: Template Authoring
@@ -29,3 +29,18 @@ The system SHALL validate template definitions before use in preview or export.
 - **WHEN** a template is missing required layout/style/rule fields
 - **THEN** the template cannot be activated
 - **AND** the user sees actionable validation feedback.
+
+### Requirement: Template Style Customization
+The system SHALL allow users to customize active template appearance in-app.
+
+#### Scenario: Update style controls
+- **WHEN** a user changes theme colors, opacity, or corner radius
+- **THEN** the overlay preview updates immediately
+- **AND** custom templates persist their updated style values.
+
+### Requirement: Sport-Specific Format Controls
+The system SHALL support format controls tied to the active sport template.
+
+#### Scenario: Tennis format configuration
+- **WHEN** a tennis template is active and a user changes games-per-set or sets-to-win
+- **THEN** scoring and overlay presentation reflect the selected tennis match format.

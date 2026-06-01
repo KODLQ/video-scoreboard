@@ -29,6 +29,22 @@ The system SHALL update overlay text/elements immediately when score values chan
 - **WHEN** a user increments or decrements a score field
 - **THEN** the previewed overlay reflects the updated value without restarting playback.
 
+### Requirement: Set Progress Visibility
+The system SHALL clearly communicate won sets and current set progression in set-based modes.
+
+#### Scenario: Display set slots
+- **WHEN** a set-based template is active
+- **THEN** the overlay displays per-set slot indicators in a `Player 1` / `Player 2` row format
+- **AND** won sets are visually distinguished from current and upcoming sets.
+
+### Requirement: Automatic Set Rollover
+The system SHALL automatically award sets and advance to the next set when win conditions are met for supported sport templates.
+
+#### Scenario: Win condition reached
+- **WHEN** a player reaches the configured set/game target with required margin
+- **THEN** that player's set counter increments
+- **AND** current set points/games reset for the next set unless the match is already won.
+
 ### Requirement: Burned-In Overlay Export
 The system SHALL include the scoreboard overlay in exported video output.
 
